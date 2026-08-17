@@ -1,4 +1,4 @@
-<?php require_once ROOT . 'views/layouts/header.php'; ?>
+
 
 <div class="auth-wrapper">
     <div class="auth-card">
@@ -79,4 +79,3 @@ Swal.fire({
 </script>
 <?php endif; ?>
 
-<?php require_once ROOT . 'views/layouts/footer.php'; ?>

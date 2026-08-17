@@ -1,5 +1,5 @@
 
-<?php require_once ROOT . 'views/layouts/header.php'; ?>
+
 
 <div class="auth-wrapper">
     <div class="auth-card">
@@ -45,4 +45,3 @@
     </div>
 </div>
 
-<?php require_once ROOT . 'views/layouts/footer.php'; ?>
